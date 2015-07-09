@@ -6,3 +6,6 @@
 * HTML Box bei Spielern abschaltbar, PN beim Betreten bei Spielern nicht anzeigen
 * Knuddels verteilen?
 * Hinweis auf /h Rollenspiele
+
+### Bugs:
+* ChannelCover - wtf? xD
