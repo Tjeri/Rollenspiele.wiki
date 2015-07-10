@@ -8,4 +8,4 @@
 * Hinweis auf /h Rollenspiele
 
 ### Bugs:
-* ChannelCover - wtf? xD
+Keine :)
