@@ -3,7 +3,7 @@
 * Übersicht aller laufenden RPGs in allen Channels
 * Vernünftige Zugangskontrolle mit Spielleiter pro RPG
 
-### 0.4 RPG Persistenz + RPG Toplisten
+### 0.4 RPG Persistenz + RPG Toplisten [in progress]
 * RPG werden gespeichert \o/
 * RPG können gestoppt und später wieder gestartet werden
 * Ansicht aller RPG / RPG im Channel / Eigener RPG
