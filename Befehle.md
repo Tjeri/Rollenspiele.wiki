@@ -19,7 +19,7 @@
 * /start ID - Startet das RPG (Beim Erstellen ist das RPG sofort gestartet)
 
 ###Mods (Privilegierte User) [& CMs]
-* /createRPG NICK - Startet RPG mit NICK als Spielleiter
+* /create NICK - Startet ein RPG mit NICK als Spielleiter
 
 ###CMs
 * /addMod NICK - Fügt NICK als Mod hinzu (NICK kann nun RPGs erstellen)
