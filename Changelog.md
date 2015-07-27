@@ -4,11 +4,11 @@
 * Vernünftige Zugangskontrolle mit Spielleiter pro RPG
 
 ### 0.4 RPG Persistenz + RPG Toplisten [in progress]
-* RPG werden gespeichert \o/
-* RPG können gestoppt und später wieder gestartet werden
-* Ansicht aller RPG / RPG im Channel / Eigener RPG
-* Quicklinks in RPG Listen zu ShowRPG und RPG bearbeiten
-* Timer für (Heute) und (Insgesamt)
-* Timer pro Spieler
+* RPG werden gespeichert \o/ [done]
+* RPG können gestoppt und später wieder gestartet werden [done]
+* Ansicht aller RPG / RPG im Channel / Eigener RPG [done]
+* Quicklinks in RPG Listen zu ShowRPG und RPG bearbeiten [done]
+* Timer für (Heute) und (Insgesamt) [done]
+* Timer pro Spieler [done]
 * Toplisten für Spieler
 * Toplisten für Channel
