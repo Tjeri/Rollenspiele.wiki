@@ -2,7 +2,11 @@
 * /join ID - Fragt beim Spielleiter vom RPG ID an, ob man mitspielen darf
 * /leave ID - Verlässt RPG ID (Man muss natürlich Mitspieler sein)
 * /rpgList - Zeigt alle laufenen RPG (in allen Channels)
+* /rpglist all - Zeigt alle gespeicherten RPGs (auch die, die grade nicht laufen)
+* /rpglist my - Zeigt alle eigenen RPGs
 * /showRPG ID - Zeigt alle Infos zum RPG ID
+* /topChannel - Zeigt eine Liste der Channel und ihrer Spielzeit
+* /topPlayer - Zeigt eine Liste der Spieler samt Spielzeit
 
 ###NUR Spielleiter
 * /acceptPlayer ID:NICK - Akzeptiert NICK im RPG ID als Spieler (bei Anfragen)
