@@ -12,3 +12,9 @@
 * Timer pro Spieler [done]
 * Toplisten für Spieler [done]
 * Toplisten für Channel [done]
+
+### 0.5 Spielersuche + CM Board?
+* Per /rpg Alle RPG Funktionen verwalten - Für Spieler und CM
+* Spielersuche ermöglichen - RPG Gesuche mit verschiedenen Einstellungen (prv/öff, Beitritt/Anfrage, m/w, evtl Altersbereich)
+* CM Board zur Kommunikation für CMs?
+* Evtl Funktion zum Rufen anderer CMs für CMs/User - Wenn es mal schnell gehen muss
