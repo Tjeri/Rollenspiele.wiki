@@ -14,7 +14,7 @@
 * /changeHost ID:NICK - Gibt den Spielleiter an NICK ab
 * /closeForJoin ID - Für Mitspiel-Anfragen geschlossen (Standard)
 * /declinePlayer ID:NICK - Lehnt Anfrage von NICK zum RPG ID ab
-* /end ID - Beendet das RPG - Es bleibt bestehen und kann später fortgesetzt werden
+* /end ID - Beendet das RPG - Es bleibt bestehen und kann später fortgesetzt werden **Auch für CMs - Bitte nur nutzen wenn Spielleiter off**
 * /openForJoin ID - Öffnet das Spiel für Mitspiel-Anfragen (/join)
 * /removePlayer ID:NICK - Entfernt NICK aus dem RPG ID oder dem Eigenen
 * /setDescription ID:BESCHREIBUNG - Setzt die Beschreibung des RPG ID (des Eigenen) zu BESCHREIBUNG
