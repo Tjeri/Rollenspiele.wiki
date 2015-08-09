@@ -1,11 +1,17 @@
-### 0.5 Spielersuche + CM Board? [ToDo]
-* Per /rpg Alle RPG Funktionen verwalten - Für Spieler und CM
+### 0.6 Spielersuche + CM Board? [ToDo]
 * Spielersuche ermöglichen - RPG Gesuche mit verschiedenen Einstellungen (prv/öff, Beitritt/Anfrage, m/w, evtl Altersbereich)
+* UI für CM Funktionen
 * CM Board zur Kommunikation für CMs?
 * Evtl Funktion zum Rufen anderer CMs für CMs/User - Wenn es mal schnell gehen muss
 * Reminder Funktion (Nachricht, wenn ein Nick wieder einen RS Channel betritt)
 
-### 0.45 Kleinere Änderungen vor v0.5
+### 0.5 UI!
+* Per /rpg öffnet sich die RPG Übersicht
+* Per /rpg ID öffnet sich das RPG direkt
+* Jeder Besucher bekommt beim Channel-Betreten ein Overlay mit Links (mindestens für /Rpg)
+* RPG Verwaltung größtenteils nur noch über UI
+
+### 0.4.5 Kleinere Änderungen vor v0.5
 * CM Gespräch Link beim Betreten des Channels für CMs (experimentell)
 * CMs können /end ID benutzen, falls der Spielleiter das vergisst
 
