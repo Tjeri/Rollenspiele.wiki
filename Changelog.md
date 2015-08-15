@@ -5,7 +5,7 @@
 * Evtl Funktion zum Rufen anderer CMs für CMs/User - Wenn es mal schnell gehen muss
 * Reminder Funktion (Nachricht, wenn ein Nick wieder einen RS Channel betritt)
 
-### 0.5 UI!
+### 0.5 UI! [in progress]
 * Per /rpg öffnet sich die RPG Übersicht
 * Per /rpg ID öffnet sich das RPG direkt
 * Jeder Besucher bekommt beim Channel-Betreten ein Overlay mit Links (mindestens für /Rpg)
