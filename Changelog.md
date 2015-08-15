@@ -4,6 +4,7 @@
 * CM Board zur Kommunikation für CMs?
 * Evtl Funktion zum Rufen anderer CMs für CMs/User - Wenn es mal schnell gehen muss
 * Reminder Funktion (Nachricht, wenn ein Nick wieder einen RS Channel betritt)
+* Statistik Tab in der Übersicht
 
 ### 0.5 UI! [in progress]
 * Per /rpg öffnet sich die RPG Übersicht
