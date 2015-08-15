@@ -29,9 +29,9 @@
 * /addMod NICK - Fügt NICK als Mod hinzu (NICK kann nun RPGs erstellen)
 * /app - Verlinkt diese Seite
 * /chans - Zeigt alle offenen Channels samt anwesender CMs
-* /delete ID - **LÖSCHT** das RPG ID - Nur benutzen, wenn die Spieler es ausnutzen oder das RPG nie wieder fortgesetzt werden soll
 * /juschu NICK - Ermahnt NICK, dass das sexuelle Anschreiben Jugendlicher zur Sperrung führen kann
 * /klammern NICK - Ermahnt NICK Klammern um seine Texte zu setzen
+* /remove ID - **LÖSCHT** das RPG ID - Nur benutzen, wenn die Spieler es ausnutzen oder das RPG nie wieder fortgesetzt werden soll
 * /removeMod NICK - Entfernt NICK als Mod (darf keine RPG mehr erstellen)
 * /removeWindow NICK - Entfernt die RPG Hinweis Box bei NICK
 * /showMods - Zeigt alle Mods
