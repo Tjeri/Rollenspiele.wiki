@@ -1,4 +1,5 @@
-### 0.6 Ui Verbesserungen?
+### 0.6 Ui Verbesserungen, Performance/Netzwerk Verbesserungen [in progress]
+* 
 
 ### 0.5 UI! [released]
 * Per /rpg öffnet sich die RPG Übersicht
