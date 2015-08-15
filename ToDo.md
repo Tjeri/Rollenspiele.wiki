@@ -4,6 +4,7 @@
     2. Chunking einbauen
     3. Paging?
 * Statistik Tab in die RPG Detailansicht
+* Channel anzeigen
 * Neue Möglichkeiten für Themen?
 
 ### Backlog
