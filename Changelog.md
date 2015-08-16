@@ -6,6 +6,10 @@
 * Per /rpg ID öffnet sich das RPG direkt
 * Jeder Besucher bekommt beim Channel-Betreten ein Overlay mit Links (mindestens für /Rpg)
 * RPG Verwaltung größtenteils nur noch über UI
+* Channel in der Übersicht angezeigt
+* KlammernPflicht - alle Texte ohne Klammern (beim RPG) werden komplett nicht gesendet (Leichte Ausnahme Regel für Android)
+* Tabs zeigen die Anzahlen der in ihnen befindlichen RPGs an
+* Traffic optimiert
 
 ### 0.4.5 Kleinere Änderungen vor v0.5 [released]
 * CM Gespräch Link beim Betreten des Channels für CMs (experimentell)
