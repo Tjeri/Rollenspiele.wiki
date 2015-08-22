@@ -1,4 +1,9 @@
-### 0.6 Ui Verbesserungen, Performance/Netzwerk Verbesserungen [in progress]
+### 0.7 UI Verbesserungen [released]
+* Channel wird (mit Link) in der Detailansicht angezeigt
+* Listen in der Übersicht sind nun sortierbar
+* Statistik Tab mit den Spielzeiten
+
+### 0.6 Ui Verbesserungen, Performance/Netzwerk Verbesserungen [released]
 * Channel in der Übersicht angezeigt
 * KlammernPflicht - alle Texte ohne Klammern (beim RPG) werden komplett nicht gesendet (Leichte Ausnahme Regel für Android)
 * Tabs zeigen die Anzahlen der in ihnen befindlichen RPGs an
