@@ -1,3 +1,9 @@
+### 0.8 Bugfixes, Mute Funktionen
+* Anzeige auf Mobile gefixt
+* Anzeige der Gesamt Spielzeit gefixt
+* /timeout eingeführt (Zeitbegrenzte Mutes)
+* /forceP eingeführt (Zwinge Leute ihre Probleme Privat zu klären)
+
 ### 0.7 UI Verbesserungen [released]
 * Channel wird (mit Link) in der Detailansicht angezeigt
 * Listen in der Übersicht sind nun sortierbar
