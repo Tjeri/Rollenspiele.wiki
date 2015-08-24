@@ -29,9 +29,15 @@
 * /addMod NICK - Fügt NICK als Mod hinzu (NICK kann nun RPGs erstellen)
 * /app - Verlinkt diese Seite
 * /chans - Zeigt alle offenen Channels samt anwesender CMs
+* /forceP - Zeigt die Liste aller User, die momentan durch /forceP gemutet sind
+* /forceP NICK1,NICK2,... - Mutet NICK1, NICK2, etc. und schickt ihnen einen Link zu einem /pp Fenster. Die User sollen ihre privaten Probleme privat klären und sich dann melden, wenn sie damit fertig sind.
+* /forceP !NICK1,NICK2,... - Entfernt den Mute bei den genannten Nicks (Kann auch nur einer sein)
 * /juschu NICK - Ermahnt NICK, dass das sexuelle Anschreiben Jugendlicher zur Sperrung führen kann
 * /klammern NICK - Ermahnt NICK Klammern um seine Texte zu setzen
 * /remove ID - **LÖSCHT** das RPG ID - Nur benutzen, wenn die Spieler es ausnutzen oder das RPG nie wieder fortgesetzt werden soll
 * /removeMod NICK - Entfernt NICK als Mod (darf keine RPG mehr erstellen)
 * /removeWindow NICK - Entfernt die RPG Hinweis Box bei NICK
 * /showMods - Zeigt alle Mods
+* /timeout - Zeigt die Liste aller User, die momenten einen Time-Out haben
+* /timeout NICK[:ZEIT] - Mutet NICK temporär für ZEIT Minuten. Wenn keine Zeit angegeben wird, ist die Standard Zeit 5 Minuten
+* /timeout !NICK - Entfernt den Time-Out von NICK
